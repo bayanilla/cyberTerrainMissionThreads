@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.coverage
+
+# Real mission threads name critical systems and single points of failure. Only sample/ is tracked.
+*.csv
+!sample/**/*.csv
+mission-out/

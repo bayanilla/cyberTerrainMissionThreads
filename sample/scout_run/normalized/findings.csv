@@ -1,0 +1,14 @@
+host_ip,hostname,os,port,proto,service,plugin_id,plugin_name,severity,cvss,cvss_version,cves,exploit_available,exploit_frameworks,source
+10.10.1.10,web01.corp.example,Linux Kernel 5.4 on Ubuntu 20.04,443,tcp,www,153884,Apache 2.4.49 < 2.4.51 Path Traversal and RCE,4,9.8,3,CVE-2021-41773 CVE-2021-42013,True,Metasploit,quarterly_scan.nessus
+10.10.1.20,app01.corp.example,Linux Kernel 5.15 on Ubuntu 22.04,8009,tcp,ajp13,134862,Apache Tomcat AJP Connector Request Injection (Ghostcat),4,9.8,3,CVE-2020-1938,True,Metasploit,quarterly_scan.nessus
+10.10.2.30,app02.corp.example,Linux Kernel 5.15 on Ubuntu 22.04,8080,tcp,www,156057,Apache Log4j < 2.15.0 Remote Code Execution (Log4Shell),4,10.0,3,CVE-2021-44228,True,Metasploit,quarterly_scan.nessus
+10.10.2.31,app03.corp.example,Linux Kernel 5.15 on Ubuntu 22.04,8080,tcp,www,156057,Apache Log4j < 2.15.0 Remote Code Execution (Log4Shell),4,10.0,3,CVE-2021-44228,True,Metasploit,quarterly_scan.nessus
+10.10.2.20,db01.corp.example,Linux Kernel 5.15 on Ubuntu 22.04,5432,tcp,postgresql,183965,PostgreSQL 13.x < 13.13 Multiple Vulnerabilities,3,8.8,3,CVE-2023-5868 CVE-2023-5869 CVE-2023-5870,False,,quarterly_scan.nessus
+10.10.2.23,db04.corp.example,Linux Kernel 5.15 on Ubuntu 22.04,5432,tcp,postgresql,183965,PostgreSQL 13.x < 13.13 Multiple Vulnerabilities,3,8.8,3,CVE-2023-5868 CVE-2023-5869 CVE-2023-5870,False,,quarterly_scan.nessus
+10.10.1.10,web01.corp.example,Linux Kernel 5.4 on Ubuntu 20.04,22,tcp,ssh,187201,OpenSSH < 9.6 Multiple Vulnerabilities (Terrapin),2,5.9,3,CVE-2023-48795,False,,quarterly_scan.nessus
+10.10.1.10,web01.corp.example,Linux Kernel 5.4 on Ubuntu 20.04,0,tcp,general,19506,Nessus Scan Information,0,,,,False,,quarterly_scan.nessus
+10.10.1.20,app01.corp.example,Linux Kernel 5.15 on Ubuntu 22.04,0,tcp,general,19506,Nessus Scan Information,0,,,,False,,quarterly_scan.nessus
+10.10.2.20,db01.corp.example,Linux Kernel 5.15 on Ubuntu 22.04,0,tcp,general,19506,Nessus Scan Information,0,,,,False,,quarterly_scan.nessus
+10.10.2.23,db04.corp.example,Linux Kernel 5.15 on Ubuntu 22.04,0,tcp,general,19506,Nessus Scan Information,0,,,,False,,quarterly_scan.nessus
+10.10.2.30,app02.corp.example,Linux Kernel 5.15 on Ubuntu 22.04,0,tcp,general,19506,Nessus Scan Information,0,,,,False,,quarterly_scan.nessus
+10.10.2.31,app03.corp.example,Linux Kernel 5.15 on Ubuntu 22.04,0,tcp,general,19506,Nessus Scan Information,0,,,,False,,quarterly_scan.nessus

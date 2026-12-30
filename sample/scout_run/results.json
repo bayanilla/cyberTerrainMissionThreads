@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "generated": "2026-12-06T12:21:28Z",
+ "summary": {
+  "vulnerability_data_available": true,
+  "scanner_ips": []
+ },
+ "coverage": {
+  "scanned_not_seen": [],
+  "active_servers_not_scanned": [
+   {
+    "ip": "10.10.0.10",
+    "services": [
+     "389/tcp",
+     "88/tcp"
+    ],
+    "sessions": 1468
+   },
+   {
+    "ip": "10.10.0.53",
+    "services": [
+     "53/udp"
+    ],
+    "sessions": 886
+   }
+  ]
+ },
+ "hosts": [
+  {
+   "host": "10.10.1.10",
+   "hostname": "web01.corp.example",
+   "priority": "P1",
+   "max_score": 100,
+   "telemetry_seen": true
+  },
+  {
+   "host": "10.10.1.20",
+   "hostname": "app01.corp.example",
+   "priority": "P1",
+   "max_score": 100,
+   "telemetry_seen": true
+  },
+  {
+   "host": "10.10.2.30",
+   "hostname": "app02.corp.example",
+   "priority": "P1",
+   "max_score": 100,
+   "telemetry_seen": true
+  },
+  {
+   "host": "10.10.2.31",
+   "hostname": "app03.corp.example",
+   "priority": "P1",
+   "max_score": 100,
+   "telemetry_seen": true
+  },
+  {
+   "host": "10.10.2.23",
+   "hostname": "db04.corp.example",
+   "priority": "P3",
+   "max_score": 49,
+   "telemetry_seen": true
+  },
+  {
+   "host": "10.10.2.20",
+   "hostname": "db01.corp.example",
+   "priority": "P3",
+   "max_score": 45,
+   "telemetry_seen": true
+  }
+ ]
+}
